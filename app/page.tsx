@@ -100,30 +100,31 @@ export default function Home() {
           ) : filteredRestaurants.length === 0 ? (
             <p className="text-center text-gray-500 py-8">条件に合うお店が見つかりませんでした。</p>
           ) : (
-            filteredRestaurants.map((restaurant) => (
-              <div key={restaurant.id} className="bg-white p-5 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
-                <div className="flex justify-between items-start">
-                  <div>
-                    <h3 className="text-lg font-bold text-gray-900">{restaurant.name}</h3>
-                    <p className="text-sm text-gray-600 mt-1">📍 {restaurant.address}</p>
-                    <div className="mt-2 text-sm">
-
-                      <span className="text-gray-500 text-xs">{restaurant.note}</span>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {filteredRestaurants.map((restaurant) => (
+                <div key={restaurant.id} className="bg-white p-5 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                  <div className="flex justify-between items-start h-full">
+                    <div>
+                      <h3 className="text-lg font-bold text-gray-900">{restaurant.name}</h3>
+                      <p className="text-sm text-gray-600 mt-1">📍 {restaurant.address}</p>
+                      <div className="mt-2 text-sm">
+                        <span className="text-gray-500 text-xs">{restaurant.note}</span>
+                      </div>
+                    </div>
+                    <div className="flex flex-col gap-2 shrink-0 ml-2">
+                      <a
+                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(restaurant.address + " " + restaurant.name)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-blue-500 hover:underline text-sm"
+                      >
+                        地図を見る ↗
+                      </a>
                     </div>
                   </div>
-                  <div className="flex flex-col gap-2">
-                    <a
-                      href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(restaurant.address + " " + restaurant.name)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-blue-500 hover:underline text-sm"
-                    >
-                      地図を見る ↗
-                    </a>
-                  </div>
                 </div>
-              </div>
-            ))
+              ))}
+            </div>
           )}
         </div>
 
