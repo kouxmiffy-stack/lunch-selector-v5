@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "name": "中華料理 萬里",
+    "address": "東京都新宿区西新宿1-1-1",
+    "maxPeople": 8,
+    "openDays": {
+      "mon": true,
+      "tue": true,
+      "wed": true,
+      "thu": true,
+      "fri": true
+    },
+    "note": "安くて早い。円卓あり。"
+  },
+  {
+    "id": "2",
+    "name": "イタリアン・ボナペティ",
+    "address": "東京都新宿区西新宿1-2-3",
+    "maxPeople": 4,
+    "openDays": {
+      "mon": false,
+      "tue": true,
+      "wed": true,
+      "thu": true,
+      "fri": true
+    },
+    "note": "パスタが美味しい。混むので早めに。"
+  },
+  {
+    "id": "3",
+    "name": "定食屋 ごはん処",
+    "address": "東京都新宿区西新宿1-5-5",
+    "maxPeople": 6,
+    "openDays": {
+      "mon": true,
+      "tue": true,
+      "wed": false,
+      "thu": true,
+      "fri": true
+    },
+    "note": "水曜定休。魚料理がおすすめ。"
+  },
+  {
+    "id": "4",
+    "name": "カレーハウス スパイス",
+    "address": "東京都新宿区西新宿2-1-1",
+    "maxPeople": 4,
+    "openDays": {
+      "mon": true,
+      "tue": true,
+      "wed": true,
+      "thu": true,
+      "fri": true
+    },
+    "note": "カウンター席のみ。少人数向け。"
+  },
+  {
+    "id": "5",
+    "name": "和食割烹 雅",
+    "address": "東京都新宿区西新宿3-3-3",
+    "maxPeople": 8,
+    "openDays": {
+      "mon": true,
+      "tue": true,
+      "wed": true,
+      "thu": true,
+      "fri": true
+    },
+    "note": "個室あり。接待にも使える。"
+  }
+]
